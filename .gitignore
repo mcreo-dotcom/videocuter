@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python / Streamlit
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
